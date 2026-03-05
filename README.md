@@ -2,13 +2,13 @@
 
 This project uses a Random Forest Regression model to predict student placement salaries based on academic performance, technical skills, and experience.
 
-## ✨ Features
+Features
 - **ML Pipeline**: Automated scaling and encoding using Scikit-Learn.
 - **Smart Tuning**: Hyperparameter optimization with GridSearchCV.
 - **Web UI**: Professional dashboard built with Streamlit.
 - **API**: Modern REST API built with FastAPI and Pydantic validation.
 
-## 🚀 How to Run
+ How to Run
 
 ### 1. Install Dependencies
 ```bash
@@ -31,7 +31,7 @@ streamlit run app.py
 uvicorn fast_api:app --reload
 ```
 
-## 🛠️ Project Structure
+## Project Structure
 - `placement.csv`: The primary dataset.
 - `train_model.py`: Complete training pipeline with grid search.
 - `app.py`: Streamlit application code.
