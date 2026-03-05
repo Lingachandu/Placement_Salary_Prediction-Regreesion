@@ -2,13 +2,13 @@
 
 This project uses a Random Forest Regression model to predict student placement salaries based on academic performance, technical skills, and experience.
 
-Features
+## Features
 - **ML Pipeline**: Automated scaling and encoding using Scikit-Learn.
 - **Smart Tuning**: Hyperparameter optimization with GridSearchCV.
 - **Web UI**: Professional dashboard built with Streamlit.
 - **API**: Modern REST API built with FastAPI and Pydantic validation.
 
- How to Run
+ ### How to Run
 
 ### 1. Install Dependencies
 ```bash
